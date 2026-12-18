@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+.github/modernize/
+data/*.gz
+paper/
+presentation/
+*.log
+.DS_Store
+Thumbs.db

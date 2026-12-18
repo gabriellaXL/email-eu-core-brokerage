@@ -1,0 +1,13 @@
+﻿,in,out,degree,pr,bc,constraint,size,external,external_ratio,across_ratio,breadth,directed
+in,10,7,7,9,6,6,7,7,0,3,2,7
+out,7,10,9,7,7,7,8,8,0,2,4,6
+degree,7,9,10,7,7,7,8,8,0,2,4,6
+pr,9,7,7,10,7,7,8,8,0,3,3,8
+bc,6,7,7,7,10,9,9,9,0,3,4,9
+constraint,6,7,7,7,9,10,9,9,0,4,4,8
+size,7,8,8,8,9,9,10,10,0,3,4,8
+external,7,8,8,8,9,9,10,10,0,3,4,8
+external_ratio,0,0,0,0,0,0,0,0,10,0,0,0
+across_ratio,3,2,2,3,3,4,3,3,0,10,0,3
+breadth,2,4,4,3,4,4,4,4,0,0,10,4
+directed,7,6,6,8,9,8,8,8,0,3,4,10

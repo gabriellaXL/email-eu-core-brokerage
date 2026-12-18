@@ -1,0 +1,28 @@
+{
+  "sha256": [
+    "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f",
+    "e5abe5b4581a480032a63adcf2576c161785f45692642c6ebb0b1276f0f33669"
+  ],
+  "nodes": 1005,
+  "labels": 1005,
+  "departments": 42,
+  "rows": 25571,
+  "duplicates": 0,
+  "loops": 642,
+  "arcs": 24929,
+  "pairs": 16064,
+  "weak": [
+    20,
+    986
+  ],
+  "strong": [
+    203,
+    803
+  ],
+  "isolates": 19,
+  "density": 0.024706150522288955,
+  "mean_total": 49.60995024875622,
+  "clustering": 0.3993549664221543,
+  "distance": 2.586933824816466,
+  "reciprocity": 0.7112198644149385
+}
